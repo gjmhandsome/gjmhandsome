@@ -1,43 +1,32 @@
-### I’m galen，Welcome to my github👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./galen-dark.svg">
+  <img src="./galen-light.svg" alt="Galen · Fintech Architect" width="100%">
+</picture>
 
-- 🔭 I’m an architect for a financial company
-- 🌱 I’m currently learning the Rust language
-- 👯 I’m looking for partners to learn together
-- 📫 How to reach me: Leave me an issue
-- ⚡ Fun fact: I am a humorous person
+你好，我是 **Galen**，在北京做金融系统架构设计。我关注交易一致性、故障恢复和系统演进。
 
----
+### 一笔转账超时了，能再试一次吗？
 
-<div style="display: flex;justify-content: space-between"> 
-    <a href="https://github.com/gjmhandsome">
-        <img width="48%" height="200" src="https://github-readme-stats.vercel.app/api?username=gjmhandsome&show_icons=true&theme=radical" />
-    </a>
-    <a href="https://github.com/gjmhandsome">
-        <img width="48%" height="200" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gjmhandsome&layout=compact&theme=radical" />
-    </a>
-</div>
-<br>
+超时只说明调用方没等到响应。假如账已经记了，回执却在路上丢了，第二次请求该怎么处理？
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=gjmhandsome&theme=radical)](https://github.com/gjmhandsome)
+<details>
+<summary>展开看一个幂等设计的例子</summary>
 
----
+假设转账只涉及同一个数据库里的两个账户。目标是让**同一笔转账最多记一次账**。
 
-### :zap: Recent Activity
+1. **认出同一笔交易。** 客户端首次提交前生成请求号，重试时沿用它。服务端对「调用方 ID + 请求号」设置唯一约束，同时保存收款方、金额和币种，用来核对重试请求。
+2. **让结果和账一起落库。** 在同一个数据库事务中登记请求、完成借贷记账并保存结果。遇到重复请求时，先核对参数。参数不同就拒绝，参数相同且原交易已成功就返回原结果。
+3. **故意丢一次回执。** 在事务提交后、响应发出前断开连接，再用原请求号并发重试。检查所有成功响应是否指向同一笔交易，账本上是否只有一组借贷记录。
 
-<!--START_SECTION:activity-->
-1. 🗣 Commented on [#2754](https://github.com/umijs/qiankun/pull/2754#issuecomment-1822834704) in [umijs/qiankun](https://github.com/umijs/qiankun)
-2. 🗣 Commented on [#2754](https://github.com/umijs/qiankun/pull/2754#issuecomment-1821992344) in [umijs/qiankun](https://github.com/umijs/qiankun)
-3. 🗣 Commented on [#2754](https://github.com/umijs/qiankun/pull/2754#issuecomment-1807559389) in [umijs/qiankun](https://github.com/umijs/qiankun)
-4. ❌ Reopened PR [#2754](https://github.com/umijs/qiankun/pull/2754) in [umijs/qiankun](https://github.com/umijs/qiankun)
-5. 🗣 Commented on [#2754](https://github.com/umijs/qiankun/pull/2754#issuecomment-1777590223) in [umijs/qiankun](https://github.com/umijs/qiankun)
-6. ❌ Closed PR [#2754](https://github.com/umijs/qiankun/pull/2754) in [umijs/qiankun](https://github.com/umijs/qiankun)
-7. 🗣 Commented on [#2754](https://github.com/umijs/qiankun/pull/2754#issuecomment-1777589910) in [umijs/qiankun](https://github.com/umijs/qiankun)
-8. ❗ Opened issue [#2](https://github.com/gjmhandsome/waterfall/issues/2) in [gjmhandsome/waterfall](https://github.com/gjmhandsome/waterfall)
-9. 🗣 Commented on [#2686](https://github.com/umijs/qiankun/issues/2686#issuecomment-1775694235) in [umijs/qiankun](https://github.com/umijs/qiankun)
-10. 💪 Opened PR [#2754](https://github.com/umijs/qiankun/pull/2754) in [umijs/qiankun](https://github.com/umijs/qiankun)
-<!--END_SECTION:activity-->
+如果记账由外部渠道完成，本地事务无法保证对方只记一次账。这时还要考虑渠道的幂等约定、交易查询和对账。
 
----
+</details>
 
-![Customized Card](https://github-readme-stats.vercel.app/api/pin?username=gjmhandsome&repo=qiankun&title_color=fff&icon_color=f9f9f9&text_color=9f9f9f&bg_color=151515)
-![Customized Card](https://github-readme-stats.vercel.app/api/pin?username=gjmhandsome&repo=my-mini-vue&title_color=fff&icon_color=f9f9f9&text_color=9f9f9f&bg_color=151515)
+[和我聊聊系统设计 ↗](https://github.com/gjmhandsome/gjmhandsome/issues/new)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./trail-dark.svg">
+  <img src="./trail-light.svg" alt="2018–2026 公开贡献按周和星期叠加。绿色代表贡献，橙色是贪吃蛇轨迹，最终拼出 GALEN。" width="100%">
+</picture>
+
+<sub>按周和星期叠加历年公开贡献。绿色代表贡献，橙色是蛇的轨迹。</sub>
