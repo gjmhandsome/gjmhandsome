@@ -18,6 +18,16 @@
 .base{animation:settle 4.6s cubic-bezier(.4,0,.18,1) both}
 .pulse{animation:pulse 3.8s .45s ease-in-out both}
 }
+@media (prefers-color-scheme:dark){
+[fill="#f5f6f4"]{fill:#12171e}
+[stroke="#b5bfc6"]{stroke:#536374}
+[stroke="#8b969e"]{stroke:#778493}
+[opacity="0.31"]{opacity:0.85}
+[stroke="#ed480b"]{stroke:#ff6e35}
+[fill="#ed480b"]{fill:#ff6e35}
+[fill="#38434c"]{fill:#ccd2dc}
+[fill="#191e24"]{fill:#f3f5f8}
+}
 </style>
 <rect width="1120" height="410" fill="#f5f6f4"/>
 <g transform="translate(826 199)">
