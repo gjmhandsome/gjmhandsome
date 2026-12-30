@@ -2,33 +2,28 @@
 
 **AI Agent Developer** · *Build intelligent systems. Turn ideas into reality.*
 
-When I open an unfamiliar codebase, my first question is usually “Where do I start?” I want an agent to show me what to read and why.
+When I open an unfamiliar codebase, I want to know where to start reading. I build small tools that point to the relevant lines and let me check the answer.
 
-## AI engineering focus
+[Portfolio](https://gjmhandsome.github.io/) · [Engineering notes](https://gjmhandsome.github.io/writing/)
 
-I’m exploring how agents choose tools, retrieve relevant code, and decide when to ask for human review.
+## Where is a tool call checked?
 
-## Planned experiment
+[**AgentLab**](https://github.com/gjmhandsome/agentlab) is my open-source multi-agent engineering playground. Its first example traces a tool call through its own TypeScript source.
 
-**`ai-agent-lab`** · Concept
+1. Two agents look up the execution engine and tool registry in parallel.
+2. You inspect both source locations and approve or reject the handoff.
+3. If you approve, a third agent combines the references into a reading guide.
 
-My first planned experiment is **Repo Guide**, a read-only agent for new contributors.
+Try the [interactive walkthrough](https://github.com/gjmhandsome/agentlab/blob/main/docs/quick-start.md) with Node.js 24.12 or later. The three scripted agents run locally without an API key.
 
-**Where would I add a new CLI command?**
+## More engineering experiments
 
-1. **Registration** — Find where an existing command gets its name.
-2. **Implementation** — Follow the handler to see what runs.
-3. **Tests** — Check the input and expected output.
+- [RAG Engineering System](https://github.com/gjmhandsome/rag-engineering) · Ask the same question about two editions of a manual. Check the answer against the cited lines.
+- [AI Automation Toolkit](https://github.com/gjmhandsome/ai-automation) · Review a release draft and retry a failed formatting step without repeating the preparation.
+- [LLM Evaluation Toolkit](https://github.com/gjmhandsome/llm-evaluation) · Compare two sample runs that both score 5/6. Find the question that got worse.
 
-**Current experiment · Design stage**  
-I plan to compare Repo Guide with keyword search. Which finds more of the relevant code? When the agent can’t find a test, does it say where it looked?
+## Get in touch
 
-**Proposed stack** · Python for the CLI, Pydantic for tool inputs, pytest for evaluation, and JSONL for run logs.
-
-## Open source interests
-
-I’m interested in contributor guides that walk through one real change, from the first file you open to the test that proves it works.
-
-## Contact
+What was the first change you tried to make in an unfamiliar repository? I’d be interested to hear where you got stuck.
 
 [gjmhandsome@gmail.com](mailto:gjmhandsome@gmail.com)
