@@ -3,44 +3,38 @@
   <img align="right" src="assets/mark-light.svg" width="46" height="46" alt="gjmhandsome">
 </picture>
 
-# AI Engineer
+# Galen · AI Engineer
 
-**AI Agent Developer** · *Build intelligent systems. Turn ideas into reality.*
+I build TypeScript tools to trace what agents do and catch regressions that an unchanged score can hide.
 
-When I open an unfamiliar codebase, I want to know where to start reading. I build small tools that point to the relevant lines and let me check the answer.
+**What does “Reject” actually stop?** In [AgentLab](https://github.com/gjmhandsome/agentlab), both read-only lookups finish before the approval prompt. Rejecting the handoff stops the editor from writing a guide.
 
-[Portfolio](https://gjmhandsome.github.io/) · [Engineering notes](https://gjmhandsome.github.io/writing/) · [Contribution snake](#user-content-contribution-snake)
+[**Compare the two recorded runs →**](https://gjmhandsome.github.io/projects/#handoff) · [Run locally](https://github.com/gjmhandsome/agentlab/blob/main/docs/quick-start.md)
 
-## Where is a tool call checked?
+Select **Rejected** and open the event log. The run ends at event 14. With **Approved**, the editor finishes at event 18. The demo uses three scripted agents and needs no API key.
 
-[**AgentLab**](https://github.com/gjmhandsome/agentlab) is my open-source multi-agent engineering playground. Its first example traces a tool call through its own TypeScript source.
+[Why two valid traces can disagree](https://gjmhandsome.github.io/writing/two-valid-traces/) · [Portfolio](https://gjmhandsome.github.io/) · [Engineering notes](https://gjmhandsome.github.io/writing/) · [Contribution snake](#user-content-contribution-snake)
 
-1. Two agents look up the execution engine and tool registry in parallel.
-2. You inspect both source locations and approve or reject the handoff.
-3. If you approve, a third agent combines the references into a reading guide.
+## Try two tools in your browser
 
-Try the [interactive walkthrough](https://github.com/gjmhandsome/agentlab/blob/main/docs/quick-start.md) with Node.js 24.12 or later. The three scripted agents run locally without an API key.
+- [**Spanfold**](https://gjmhandsome.github.io/spanfold/) · How can 477 ms of work fit into a 416 ms retrieval step? Select **Find passages** and look for the 125 ms overlap. [Source](https://github.com/gjmhandsome/spanfold)
+- [**Context Budget**](https://gjmhandsome.github.io/context-budget/) · Set the limit to 350 bytes and pin **Hold policy**. Raise it to 361 to see the proposed code fit alongside the rule. [Source](https://github.com/gjmhandsome/context-budget)
 
-## Try it in your browser
+## What would you ship?
 
-- [**Spanfold**](https://gjmhandsome.github.io/spanfold/) · See how 477 ms of work fits inside a 416 ms request. Open the sample trace and select **Find passages**. [Source](https://github.com/gjmhandsome/spanfold)
-- [**Context Budget**](https://gjmhandsome.github.io/context-budget/) · Fit a code review into 350 bytes. Pin the policy, then see what changes at 361 bytes. [Source](https://github.com/gjmhandsome/context-budget)
+Three offline experiments use the same fictional notebook app, Leafnote.
 
-Both tools process files in your browser. Each also runs from the command line.
-
-## More engineering experiments
-
-- [RAG Engineering System](https://github.com/gjmhandsome/rag-engineering) · Ask the same question about two editions of a manual. Check the answer against the cited lines.
-- [AI Automation Toolkit](https://github.com/gjmhandsome/ai-automation) · Review the changes before formatting a release draft. Retry a failed step without repeating the preparation.
-- [LLM Evaluation Toolkit](https://github.com/gjmhandsome/llm-evaluation) · Compare two sample runs that both score 5/6. Find the answer that regressed.
+- [LLM Evaluation](https://github.com/gjmhandsome/llm-evaluation) · Both sample runs score 5/6. Which answer got worse?
+- [RAG Engineering](https://github.com/gjmhandsome/rag-engineering) · The manual says you can export image paths. Does that answer a question about thumbnails?
+- [AI Automation](https://github.com/gjmhandsome/ai-automation) · Retry a failed formatting step. Check how many times the release draft was prepared.
 
 ## Get in touch
 
-What was the first change you tried to make in an unfamiliar repository? I’d be interested to hear where you got stuck.
-
-[gjmhandsome@gmail.com](mailto:gjmhandsome@gmail.com)
+Where did an agent do something you didn’t expect? [Email me](mailto:gjmhandsome@gmail.com) with a short, anonymized example.
 
 ## Contribution snake
+
+This snapshot includes my [retrospective AI study notes](https://github.com/gjmhandsome/ai-learning-notes), compiled starting in December 2026. Their dates organize topics and don’t indicate when I did the work.
 
 <picture>
   <source media="(max-width: 820px) and (prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/snake-mobile-still-dark.svg">
@@ -50,7 +44,7 @@ What was the first change you tried to make in an unfamiliar repository? I’d b
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/snake-still-dark.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/snake-still-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
-  <img src="assets/snake-light.svg" width="100%" alt="A snake crosses GitHub activity from 2018 to 2026. Its orange trail spells GALEN.">
+  <img src="assets/snake-light.svg" width="100%" alt="A snake spells GALEN across a 2018 to 2026 calendar that includes retrospective study entries.">
 </picture>
 
-<sub>Snapshot taken on December 30, 2026. Green squares combine public contributions by week and weekday across all nine years. On small screens, each column spans two weeks. The orange trail spells GALEN.</sub>
+<sub>Snapshot taken on December 30, 2026. Green squares combine contributions across years by week and weekday. Each mobile column spans two weeks.</sub>
