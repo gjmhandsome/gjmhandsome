@@ -5,19 +5,21 @@
 
 # Galen · AI Engineer
 
-I build TypeScript tools to trace what agents do and catch regressions that an unchanged score can hide.
+I build TypeScript tools to trace agent runs, check when a human can still intervene and catch regressions.
 
-**What does “Reject” actually stop?** In [AgentLab](https://github.com/gjmhandsome/agentlab), both read-only lookups finish before the approval prompt. Rejecting the handoff stops the editor from writing a guide.
+I worked on frontend infrastructure and developer platforms at a leading internet company. I then spent four years working on infrastructure and platform architecture in financial services.
 
-[**Compare the two recorded runs →**](https://gjmhandsome.github.io/projects/#handoff) · [Run locally](https://github.com/gjmhandsome/agentlab/blob/main/docs/quick-start.md)
+**What does “Reject” actually stop?** In [AgentLab](https://github.com/gjmhandsome/agentlab), two agents finish reading source files before the approval prompt appears. You can still stop the editor from writing a guide.
 
-Select **Rejected** and open the event log. The run ends at event 14. With **Approved**, the editor finishes at event 18. The demo uses three scripted agents and needs no API key.
+[**Find the early approval →**](https://gjmhandsome.github.io/trace-review/) · [Compare approved and rejected runs](https://gjmhandsome.github.io/projects/#handoff) · [Run locally](https://github.com/gjmhandsome/agentlab/blob/main/docs/trace-review.md)
 
-[Why two valid traces can disagree](https://gjmhandsome.github.io/writing/two-valid-traces/) · [Portfolio](https://gjmhandsome.github.io/) · [Engineering notes](https://gjmhandsome.github.io/writing/) · [Contribution snake](#user-content-contribution-snake)
+I moved the approval request one event earlier in a copy of the recording. The checker flags event 12. Switch to **Reordered** and the two reads finish in the opposite order. That run is valid. The demo uses three scripted agents and needs no API key.
 
-## Try two tools in your browser
+[Why two valid traces can disagree](https://gjmhandsome.github.io/writing/two-valid-traces/) · [About me](https://gjmhandsome.github.io/about/) · [Portfolio](https://gjmhandsome.github.io/) · [Engineering notes](https://gjmhandsome.github.io/writing/) · [Contribution snake](#user-content-contribution-snake)
 
-- [**Spanfold**](https://gjmhandsome.github.io/spanfold/) · How can 477 ms of work fit into a 416 ms retrieval step? Select **Find passages** and look for the 125 ms overlap. [Source](https://github.com/gjmhandsome/spanfold)
+## Inspect timing and context
+
+- [**Spanfold**](https://gjmhandsome.github.io/spanfold/#agentlab-parallel) · The two reads in AgentLab’s approved run overlapped by about 400 µs. Why did this run still take longer than the serial one? Compare the two recordings or open your own OpenTelemetry trace. [Source](https://github.com/gjmhandsome/spanfold)
 - [**Context Budget**](https://gjmhandsome.github.io/context-budget/) · Set the limit to 350 bytes and pin **Hold policy**. Raise it to 361 to see the proposed code fit alongside the rule. [Source](https://github.com/gjmhandsome/context-budget)
 
 ## What would you ship?
