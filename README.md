@@ -50,7 +50,7 @@ What was the first change you tried to make in an unfamiliar repository? I’d b
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/snake-still-dark.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/snake-still-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
-  <img src="assets/snake-light.svg" width="100%" alt="A blue snake visits weeks with GitHub contributions from 2018 to 2026.">
+  <img src="assets/snake-light.svg" width="100%" alt="A snake crosses GitHub activity from 2018 to 2026. Its orange trail spells GALEN.">
 </picture>
 
-<sub>Snapshot taken on December 30, 2026. Each square covers up to seven days, starting January 1. Years wrap onto two lines on small screens. The numbers on the right are annual totals.</sub>
+<sub>Snapshot taken on December 30, 2026. Green squares combine public contributions by week and weekday across all nine years. On small screens, each column spans two weeks. The orange trail spells GALEN.</sub>
