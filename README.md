@@ -9,7 +9,7 @@
 
 When I open an unfamiliar codebase, I want to know where to start reading. I build small tools that point to the relevant lines and let me check the answer.
 
-[Portfolio](https://gjmhandsome.github.io/) · [Engineering notes](https://gjmhandsome.github.io/writing/) · [Contribution snake](#contribution-snake)
+[Portfolio](https://gjmhandsome.github.io/) · [Engineering notes](https://gjmhandsome.github.io/writing/) · [Contribution snake](#user-content-contribution-snake)
 
 ## Where is a tool call checked?
 
