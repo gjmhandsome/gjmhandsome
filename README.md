@@ -17,18 +17,18 @@ I moved the approval request one event earlier in a copy of the recording. The c
 
 [Why two valid traces can disagree](https://gjmhandsome.github.io/writing/two-valid-traces/) · [About me](https://gjmhandsome.github.io/about/) · [Portfolio](https://gjmhandsome.github.io/) · [Engineering notes](https://gjmhandsome.github.io/writing/) · [Contribution snake](#user-content-contribution-snake)
 
-## Inspect timing and context
+## What happens around an approval?
 
 - [**Spanfold**](https://gjmhandsome.github.io/spanfold/#agentlab-parallel) · The two reads in AgentLab’s approved run overlapped by about 400 µs. Why did this run still take longer than the serial one? Compare the two recordings or open your own OpenTelemetry trace. [Source](https://github.com/gjmhandsome/spanfold)
-- [**Context Budget**](https://gjmhandsome.github.io/context-budget/) · Set the limit to 350 bytes and pin **Hold policy**. Raise it to 361 to see the proposed code fit alongside the rule. [Source](https://github.com/gjmhandsome/context-budget)
+- [**AI Automation**](https://github.com/gjmhandsome/ai-automation/blob/main/docs/recovery.md) · A worker saves a release draft, then stops before reporting success. Restart it or race four workers. Only one draft is committed to the local SQLite database.
+- [**Context Budget**](https://gjmhandsome.github.io/context-budget/) · What did the reviewer get to read? Set the limit to 350 bytes. Pinning the policy drops the code. Adding 11 bytes instead drops the test. [Source](https://github.com/gjmhandsome/context-budget)
 
 ## What would you ship?
 
-Three offline experiments use the same fictional notebook app, Leafnote.
+I tested two retrieval rules on the manuals for a fictional notebook app. [Six answers changed while the score stayed at 6/12](https://gjmhandsome.github.io/writing/six-out-of-twelve/).
 
-- [LLM Evaluation](https://github.com/gjmhandsome/llm-evaluation) · Both sample runs score 5/6. Which answer got worse?
-- [RAG Engineering](https://github.com/gjmhandsome/rag-engineering) · The manual says you can export image paths. Does that answer a question about thumbnails?
-- [AI Automation](https://github.com/gjmhandsome/ai-automation) · Retry a failed formatting step. Check how many times the release draft was prepared.
+- [RAG Engineering](https://github.com/gjmhandsome/rag-engineering/tree/main/experiments/holdout) · A stricter rule rejected three more unsupported answers. Which useful passages disappeared with them?
+- [LLM Evaluation](https://github.com/gjmhandsome/llm-evaluation) · Compare those two runs by case ID or bring your own saved outputs. A new pass cannot cancel a regression.
 
 ## Get in touch
 
