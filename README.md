@@ -19,8 +19,8 @@ Try the [interactive walkthrough](https://github.com/gjmhandsome/agentlab/blob/m
 ## More engineering experiments
 
 - [RAG Engineering System](https://github.com/gjmhandsome/rag-engineering) · Ask the same question about two editions of a manual. Check the answer against the cited lines.
-- [AI Automation Toolkit](https://github.com/gjmhandsome/ai-automation) · Review a release draft and retry a failed formatting step without repeating the preparation.
-- [LLM Evaluation Toolkit](https://github.com/gjmhandsome/llm-evaluation) · Compare two sample runs that both score 5/6. Find the question that got worse.
+- [AI Automation Toolkit](https://github.com/gjmhandsome/ai-automation) · Review the changes before formatting a release draft. Retry a failed step without repeating the preparation.
+- [LLM Evaluation Toolkit](https://github.com/gjmhandsome/llm-evaluation) · Compare two sample runs that both score 5/6. Find the answer that regressed.
 
 ## Get in touch
 
