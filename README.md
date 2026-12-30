@@ -43,10 +43,14 @@ What was the first change you tried to make in an unfamiliar repository? I’d b
 ## Contribution snake
 
 <picture>
+  <source media="(max-width: 820px) and (prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/snake-mobile-still-dark.svg">
+  <source media="(max-width: 820px) and (prefers-reduced-motion: reduce)" srcset="assets/snake-mobile-still-light.svg">
+  <source media="(max-width: 820px) and (prefers-color-scheme: dark)" srcset="assets/snake-mobile-dark.svg">
+  <source media="(max-width: 820px)" srcset="assets/snake-mobile-light.svg">
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/snake-still-dark.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/snake-still-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
-  <img src="assets/snake-light.svg" width="100%" alt="A blue snake visits weeks with contributions from 2018 to 2026. Each row is one year.">
+  <img src="assets/snake-light.svg" width="100%" alt="A blue snake visits weeks with GitHub contributions from 2018 to 2026.">
 </picture>
 
-<sub>Snapshot taken on December 30, 2026. Each row starts on January 1. Each square covers up to seven days. The numbers on the right are annual totals.</sub>
+<sub>Snapshot taken on December 30, 2026. Each square covers up to seven days, starting January 1. Years wrap onto two lines on small screens. The numbers on the right are annual totals.</sub>
