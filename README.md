@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/mark-dark.svg">
+  <img align="right" src="assets/mark-light.svg" width="46" height="46" alt="gjmhandsome">
+</picture>
+
 # AI Engineer
 
 **AI Agent Developer** · *Build intelligent systems. Turn ideas into reality.*
@@ -16,6 +21,13 @@ When I open an unfamiliar codebase, I want to know where to start reading. I bui
 
 Try the [interactive walkthrough](https://github.com/gjmhandsome/agentlab/blob/main/docs/quick-start.md) with Node.js 24.12 or later. The three scripted agents run locally without an API key.
 
+## Try it in your browser
+
+- [**Spanfold**](https://gjmhandsome.github.io/spanfold/) · See how 477 ms of work fits inside a 416 ms request. Open the sample trace and select **Find passages**. [Source](https://github.com/gjmhandsome/spanfold)
+- [**Context Budget**](https://gjmhandsome.github.io/context-budget/) · Fit a code review into 350 bytes. Pin the policy, then see what changes at 361 bytes. [Source](https://github.com/gjmhandsome/context-budget)
+
+Both tools process files in your browser. Each also runs from the command line.
+
 ## More engineering experiments
 
 - [RAG Engineering System](https://github.com/gjmhandsome/rag-engineering) · Ask the same question about two editions of a manual. Check the answer against the cited lines.
@@ -27,3 +39,14 @@ Try the [interactive walkthrough](https://github.com/gjmhandsome/agentlab/blob/m
 What was the first change you tried to make in an unfamiliar repository? I’d be interested to hear where you got stuck.
 
 [gjmhandsome@gmail.com](mailto:gjmhandsome@gmail.com)
+
+## Contribution snake
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/snake-still-dark.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/snake-still-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
+  <img src="assets/snake-light.svg" width="100%" alt="A blue snake visits weeks with contributions from 2018 to 2026. Each row is one year.">
+</picture>
+
+<sub>Snapshot taken on December 30, 2026. Each row starts on January 1. Each square covers up to seven days. The numbers on the right are annual totals.</sub>
